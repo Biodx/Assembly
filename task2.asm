@@ -1,0 +1,44 @@
+Loopmain: READ X
+LOAD X
+ADD 1
+BRZERO Exit
+LOAD X
+SUB 999
+BRZPOS Prime
+LOAD X
+SUB 100
+BRZPOS Prime
+BR Loopmain
+
+Prime: LOAD X
+LOAD X
+STORE V
+SUB V
+ADD 2
+STORE I
+Loop: LOAD V
+DIV I
+MULT I
+SUB V
+BRZERO Loopmain
+LOAD I
+ADD 1
+STORE I
+SUB V
+BRNEG Loop
+LOAD V
+ADD P
+STORE P
+BR Loopmain
+
+Exit: LOAD P
+STORE S
+WRITE S
+STOP
+
+
+X 0
+S 0
+P 0
+I 2
+V 0

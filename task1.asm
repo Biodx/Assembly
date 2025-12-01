@@ -1,0 +1,21 @@
+Loop: READ X
+LOAD X
+ADD 1
+BRZERO Exit
+LOAD X
+SUB 9
+BRPOS Loop
+LOAD X
+ADD 9
+BRNEG Loop
+LOAD X
+ADD S
+STORE S
+BR Loop
+
+Exit: WRITE S
+STOP
+
+
+X 0
+S 0
